@@ -1,0 +1,9 @@
+# Ignore large binary files
+activity/Back-end/venv/Lib/site-packages/cv2/cv2.pyd
+activity/CSC-Activity/node_modules/electron/dist/electron.exe
+
+# System and IDE files
+.DS_Store
+Thumbs.db
+*.swp
+*.swo
