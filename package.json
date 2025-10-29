@@ -1,0 +1,10 @@
+{
+  "name": "csc-workspace",
+  "version": "1.0.0",
+  "private": true,
+  "scripts": {
+    "start": "npm --prefix ./CSC/activity/CSC-Activity run start",
+    "install-frontend": "npm --prefix ./CSC/activity/CSC-Activity install",
+    "frontend-dev": "npm --prefix ./CSC/activity/CSC-Activity run dev"
+  }
+}
